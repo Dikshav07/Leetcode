@@ -8,6 +8,7 @@ public:
         }
 
         vector<int> f(n, 2), g(n, 2);
+
         f[0] = 1;
         g[n - 1] = 1;
 
@@ -17,7 +18,7 @@ public:
             }
         }
 
-        for (int i = n - 3; i >= 0; i--) {
+        for (int i = n-3; i>=0; i--) {
             if (d[i + 1] == d[i + 2]) {
                 g[i] = g[i + 1] + 1;
             }
