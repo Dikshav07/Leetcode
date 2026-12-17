@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Dikshav07/Leetcode/tree/master/0039-combination-sum) |
+| [0057-insert-interval](https://github.com/Dikshav07/Leetcode/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/Dikshav07/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0090-subsets-ii](https://github.com/Dikshav07/Leetcode/tree/master/0090-subsets-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dikshav07/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
