@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/Dikshav07/Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0097-interleaving-string](https://github.com/Dikshav07/Leetcode/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/Dikshav07/Leetcode/tree/master/0115-distinct-subsequences) |
+| [0139-word-break](https://github.com/Dikshav07/Leetcode/tree/master/0139-word-break) |
 | [0486-predict-the-winner](https://github.com/Dikshav07/Leetcode/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/Dikshav07/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Dikshav07/Leetcode/tree/master/0877-stone-game) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Dikshav07/Leetcode/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/Dikshav07/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0090-subsets-ii](https://github.com/Dikshav07/Leetcode/tree/master/0090-subsets-ii) |
+| [0139-word-break](https://github.com/Dikshav07/Leetcode/tree/master/0139-word-break) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dikshav07/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Dikshav07/Leetcode/tree/master/0486-predict-the-winner) |
 | [0609-find-duplicate-file-in-system](https://github.com/Dikshav07/Leetcode/tree/master/0609-find-duplicate-file-in-system) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Dikshav07/Leetcode/tree/master/0013-roman-to-integer) |
+| [0139-word-break](https://github.com/Dikshav07/Leetcode/tree/master/0139-word-break) |
 | [0609-find-duplicate-file-in-system](https://github.com/Dikshav07/Leetcode/tree/master/0609-find-duplicate-file-in-system) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Dikshav07/Leetcode/tree/master/0953-verifying-an-alien-dictionary) |
 | [1202-smallest-string-with-swaps](https://github.com/Dikshav07/Leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Dikshav07/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0097-interleaving-string](https://github.com/Dikshav07/Leetcode/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/Dikshav07/Leetcode/tree/master/0115-distinct-subsequences) |
+| [0139-word-break](https://github.com/Dikshav07/Leetcode/tree/master/0139-word-break) |
 | [0394-decode-string](https://github.com/Dikshav07/Leetcode/tree/master/0394-decode-string) |
 | [0609-find-duplicate-file-in-system](https://github.com/Dikshav07/Leetcode/tree/master/0609-find-duplicate-file-in-system) |
 | [0678-valid-parenthesis-string](https://github.com/Dikshav07/Leetcode/tree/master/0678-valid-parenthesis-string) |
@@ -612,4 +616,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Dikshav07/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Dikshav07/Leetcode/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Dikshav07/Leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Dikshav07/Leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
