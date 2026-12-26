@@ -7,9 +7,7 @@ public:
         {
 
             if (!st.erase(b))
-            {
                 st.insert(b);    
-            } 
         }
 
         return vector<int>(st.begin(), st.end());
